@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+backend/aethereval.db
+backend/aethereval.db-journal
+
+# Environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# OS metadata
+.DS_Store
+Thumbs.db
